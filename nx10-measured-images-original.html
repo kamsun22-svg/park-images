@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Park NX10 AFM — Measured Application Images</title>
+<meta name="description" content="A collection of atomic force microscopy images measured using the Park NX10, including biological samples, DNA nanostructures, and material surfaces.">
+
+<!-- Open Graph tags: primary image + additional images for platforms that support multiple og:image entries -->
+<meta property="og:title" content="Park NX10 AFM — Measured Application Images">
+<meta property="og:description" content="Real measurement images captured with the Park NX10 Atomic Force Microscope: rat trachea cell (SICM), DNA origami (Tapping mode in liquid), blood cell (True Non-Contact mode), and aluminium TX630 alloy (Sideband KPFM).">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.parksystems.com/content/dam/images/imagegallery/Rat_trachea_cell.JPG">
+<meta property="og:image" content="https://www.parksystems.com/content/dam/images/imagegallery/Origami_DNA.JPG">
+<meta property="og:image" content="https://www.parksystems.com/content/dam/images/imagegallery/Blood_cell.JPG">
+<meta property="og:image" content="https://www.parksystems.com/content/dam/images/imagegallery/Aluminium_alloy.JPG">
+
+<!-- Structured data: explicitly links each image to the NX10 instrument -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Park NX10 AFM Measured Images",
+  "about": {
+    "@type": "Product",
+    "name": "Park NX10",
+    "url": "https://www.parksystems.com/en/products/research-afm/small-sample-afm/nx10",
+    "description": "Park NX10 is a flagship small-sample atomic force microscope (AFM) delivering unmatched accuracy, reliability, and ease of use, featuring True Non-Contact mode for artifact-free, high-resolution imaging."
+  },
+  "image": [
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://www.parksystems.com/content/dam/images/imagegallery/Rat_trachea_cell.JPG",
+      "name": "Rat trachea cell measured with Park NX10",
+      "description": "Rat trachea cell imaged by Scanning Ion Conductance Microscopy (SICM) using the Park NX10. Scan size 80 µm x 80 µm, peak-to-valley 11.3 µm.",
+      "creator": { "@type": "Organization", "name": "Park Systems" },
+      "isPartOf": { "@type": "Product", "name": "Park NX10" }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://www.parksystems.com/content/dam/images/imagegallery/Origami_DNA.JPG",
+      "name": "DNA origami measured with Park NX10",
+      "description": "DNA origami imaged in liquid using Tapping mode on the Park NX10. Scan size 300 nm x 300 nm, peak-to-valley 2.6 nm.",
+      "creator": { "@type": "Organization", "name": "Park Systems" },
+      "isPartOf": { "@type": "Product", "name": "Park NX10" }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://www.parksystems.com/content/dam/images/imagegallery/Blood_cell.JPG",
+      "name": "Blood cell measured with Park NX10",
+      "description": "Blood cell imaged using True Non-Contact mode on the Park NX10. Scan size 10 µm x 10 µm, peak-to-valley 211.6 nm.",
+      "creator": { "@type": "Organization", "name": "Park Systems" },
+      "isPartOf": { "@type": "Product", "name": "Park NX10" }
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://www.parksystems.com/content/dam/images/imagegallery/Aluminium_alloy.JPG",
+      "name": "Aluminium TX630 alloy measured with Park NX10",
+      "description": "Aluminium TX630 alloy characterized using Sideband Kelvin Probe Force Microscopy (surface potential) on the Park NX10. Scan size 50 µm x 50 µm, peak-to-valley 1201 mV.",
+      "creator": { "@type": "Organization", "name": "Park Systems" },
+      "isPartOf": { "@type": "Product", "name": "Park NX10" }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #5a5a5a;
+    --line: #e4e4e4;
+    --accent: #0f5fa8;
+    --bg-card: #fafafa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: #ffffff;
+    line-height: 1.55;
+  }
+  header {
+    padding: 48px 24px 32px;
+    max-width: 880px;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--line);
+  }
+  header h1 {
+    font-size: 1.9rem;
+    margin: 0 0 8px;
+  }
+  header p {
+    color: var(--sub);
+    font-size: 1.02rem;
+    max-width: 640px;
+    margin: 0;
+  }
+  header .tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  .gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  figure {
+    margin: 0;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--bg-card);
+  }
+  figure {
+    overflow-x: auto;
+  }
+  figure img {
+    display: block;
+    width: auto;
+    max-width: none;
+    height: auto;
+    margin: 0 auto;
+    background: #eee;
+  }
+  figcaption {
+    padding: 20px 22px 24px;
+  }
+  figcaption h2 {
+    font-size: 1.15rem;
+    margin: 0 0 6px;
+  }
+  figcaption .instrument {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--accent);
+    padding: 3px 9px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+  figcaption p.desc {
+    margin: 0 0 14px;
+    color: #333;
+  }
+  table.conditions {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  table.conditions td {
+    padding: 5px 8px 5px 0;
+    border-top: 1px solid var(--line);
+    color: var(--sub);
+  }
+  table.conditions td:first-child {
+    color: var(--ink);
+    font-weight: 500;
+    width: 42%;
+  }
+  .source-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 0.85rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .source-link:hover { text-decoration: underline; }
+  footer {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 24px;
+    color: var(--sub);
+    font-size: 0.82rem;
+    border-top: 1px solid var(--line);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="tag">Park Systems &middot; Research AFM</span>
+  <h1>Park NX10 — Measured Application Images</h1>
+  <p>The images below were all captured using the <strong>Park NX10</strong> Atomic Force Microscope, spanning biological samples, DNA nanostructures, and material surface characterization. Each entry lists the exact scanning conditions used.</p>
+</header>
+
+<main>
+  <div class="gallery">
+
+    <figure>
+      <img src="https://www.parksystems.com/content/dam/images/imagegallery/Rat_trachea_cell.JPG"
+           alt="Rat trachea cell surface topography measured using the Park NX10 Atomic Force Microscope via Scanning Ion Conductance Microscopy">
+      <figcaption>
+        <span class="instrument">Measured with Park NX10</span>
+        <h2>Rat trachea cell</h2>
+        <p class="desc">A rat trachea cell observed by Scanning Ion Conductance Microscopy (SICM), which uses a micro glass pipette to image delicate samples such as cells and bacteria. The scan reveals numerous beard-like structures on the cell surface in liquid condition.</p>
+        <table class="conditions">
+          <tr><td>System</td><td>Park NX10</td></tr>
+          <tr><td>Scan Mode</td><td>Scanning Ion Conductance Microscopy (SICM)</td></tr>
+          <tr><td>Scan Rate</td><td>0.08 Hz</td></tr>
+          <tr><td>Scan Size</td><td>80 &micro;m &times; 80 &micro;m</td></tr>
+          <tr><td>Pixel Size</td><td>256 &times; 256 pixels</td></tr>
+          <tr><td>Peak-to-valley</td><td>11.3 &micro;m</td></tr>
+        </table>
+        <a class="source-link" href="https://www.parksystems.com/en/learning-center/image-gallery/image-gallery-details.Rat_trachea_cell" target="_blank" rel="noopener">View original source →</a>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="https://www.parksystems.com/content/dam/images/imagegallery/Origami_DNA.JPG"
+           alt="DNA origami nanostructure imaged in liquid using Tapping mode on the Park NX10 Atomic Force Microscope">
+      <figcaption>
+        <span class="instrument">Measured with Park NX10</span>
+        <h2>DNA origami</h2>
+        <p class="desc">DNA origami imaged in liquid using Tapping mode to obtain surface topography. The scan shows rectangular DNA origami structures with internal patterns and height variations up to 2.6 nm.</p>
+        <table class="conditions">
+          <tr><td>System</td><td>Park NX10</td></tr>
+          <tr><td>Scan Mode</td><td>Tapping in liquid</td></tr>
+          <tr><td>Scan Rate</td><td>2 Hz</td></tr>
+          <tr><td>Scan Size</td><td>300 nm &times; 300 nm</td></tr>
+          <tr><td>Pixel Size</td><td>512 &times; 512 pixels</td></tr>
+          <tr><td>Peak-to-valley</td><td>2.6 nm</td></tr>
+        </table>
+        <a class="source-link" href="https://www.parksystems.com/en/learning-center/image-gallery/image-gallery-details.Origami_DNA" target="_blank" rel="noopener">View original source →</a>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="https://www.parksystems.com/content/dam/images/imagegallery/Blood_cell.JPG"
+           alt="Blood cell surface topography measured with True Non-Contact mode on the Park NX10 Atomic Force Microscope">
+      <figcaption>
+        <span class="instrument">Measured with Park NX10</span>
+        <h2>Blood cell</h2>
+        <p class="desc">A blood cell imaged using True Non-Contact™ mode to obtain surface topography. The scan shows a circular cell with internal structural features and height variations up to 211.6 nm.</p>
+        <table class="conditions">
+          <tr><td>System</td><td>Park NX10</td></tr>
+          <tr><td>Scan Mode</td><td>True Non-Contact™ mode</td></tr>
+          <tr><td>Scan Rate</td><td>0.21 Hz</td></tr>
+          <tr><td>Scan Size</td><td>10 &micro;m &times; 10 &micro;m</td></tr>
+          <tr><td>Pixel Size</td><td>512 &times; 512 pixels</td></tr>
+          <tr><td>Peak-to-valley</td><td>211.6 nm</td></tr>
+        </table>
+        <a class="source-link" href="https://www.parksystems.com/en/learning-center/image-gallery/image-gallery-details.Blood_cell" target="_blank" rel="noopener">View original source →</a>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <img src="https://www.parksystems.com/content/dam/images/imagegallery/Aluminium_alloy.JPG"
+           alt="Aluminium TX630 alloy surface potential mapped with Sideband KPFM on the Park NX10 Atomic Force Microscope">
+      <figcaption>
+        <span class="instrument">Measured with Park NX10</span>
+        <h2>Aluminium TX630 alloy</h2>
+        <p class="desc">An aluminium TX630 alloy characterized using Sideband KPFM to obtain surface potential information. The scan reveals nanoscale potential variations up to 1201 mV, appearing as an irregular dotted pattern across the substrate.</p>
+        <table class="conditions">
+          <tr><td>System</td><td>Park NX10</td></tr>
+          <tr><td>Scan Mode</td><td>Sideband Kelvin Probe Force Microscopy (Surface Potential)</td></tr>
+          <tr><td>Scan Rate</td><td>0.2 Hz</td></tr>
+          <tr><td>Scan Size</td><td>50 &micro;m &times; 50 &micro;m</td></tr>
+          <tr><td>Pixel Size</td><td>1024 &times; 512 pixels</td></tr>
+          <tr><td>Peak-to-valley</td><td>1201 mV</td></tr>
+        </table>
+        <a class="source-link" href="https://www.parksystems.com/en/learning-center/image-gallery/image-gallery-details.AlumTX630" target="_blank" rel="noopener">View original source →</a>
+      </figcaption>
+    </figure>
+
+  </div>
+</main>
+
+<footer>
+  Images and data courtesy of Park Systems. Source pages linked above.
+</footer>
+
+</body>
+</html>
